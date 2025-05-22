@@ -1,0 +1,13 @@
+[project]
+name = "5kbarcode"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = "==3.11.11"
+dependencies = [
+    "python-barcode>=0.15.1",
+    "mathutils>=3.3.0",
+    "numpy==1.26.4",
+    "bpy>=4.4.0",
+    "fake-bpy-module>=20250519",
+]
